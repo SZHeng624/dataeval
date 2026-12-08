@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0f">
+  <meta name="description" content="SciHorizon-DataEVA 异构科学数据 AI 就绪评价动态示意：数据画像、指标适配、知识规划、工具执行与可追溯报告。">
+  <title>DataEVA · 科学数据 AI 就绪评价</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/film.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#play">跳转播放控制</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M6 5v14m12-14L8 12l10 7z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14M6 5l10 7-10 7z"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18M3 15h18"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="1.5"/><path d="m3 18 6-6 4 4 4-6 4 7"/></symbol>
+    <symbol id="i-molecule" viewBox="0 0 24 24"><path d="m6 6 12 2-6 11z"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="12" cy="19" r="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-11v1"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 10h5m2 0h5M6 14h3m2 0h7"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M3 3l9 2 9-2v16l-9 2-9-2z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  </defs></svg>
+  <div class="app" id="app">
+    <header class="header">
+      <a class="brand" href="#" aria-label="DataEVA 返回开场"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>SciHorizon<span class="brand-divider">/</span><strong>DataEVA</strong></span></a>
+      <div class="header-topic"><span class="tiny-line"></span>科学数据 AI 就绪评价<span class="header-en">INTERACTIVE RESEARCH FILM</span></div>
+      <div class="header-actions"><span class="demo-label">流程示意</span><button class="icon-button" id="about" aria-label="查看演示说明与来源"><svg><use href="#i-info"/></svg></button></div>
+    </header>
+
+    <main class="main">
+      <section class="narrative" aria-labelledby="chapter-title">
+        <div class="chapter-eyebrow"><span class="chapter-number" id="chapter-number">01 / 06</span><span id="chapter-en">HETEROGENEOUS DATA</span></div>
+        <div class="narrative-text" id="narrative-text"><h1 id="chapter-title">每一份数据，<br>都有不同的起点。</h1><p class="description" id="description"></p></div>
+        <div class="takeaway" id="takeaway"></div>
+        <div class="case-picker"><span class="control-label">探索示意数据</span><div class="case-tabs" role="group" aria-label="选择示意数据类型"><button data-case="table" aria-pressed="true"><svg><use href="#i-table"/></svg>表格</button><button data-case="image" aria-pressed="false"><svg><use href="#i-image"/></svg>图像</button><button data-case="molecule" aria-pressed="false"><svg><use href="#i-molecule"/></svg>分子结构</button></div></div>
+        <div class="narrative-bottom"><span class="small-cross">+</span><span>Sci-TQA<sup>2</sup> PRINCIPLES</span><span class="narrative-rule"></span><span>2026</span></div>
+      </section>
+
+      <section class="visual" id="visual" aria-label="数据评价动态机制图">
+        <div class="visual-heading"><span id="visual-label">从多模态科学数据开始</span><span id="visual-step">INPUT / SCIENTIFIC DATA</span></div>
+        <div class="viewport" id="viewport"><div class="world" id="world"></div><div class="overview" id="overview" aria-hidden="true"></div></div>
+        <div class="visual-caption" id="visual-caption"><span class="caption-line"></span><span id="caption-text">多种数据形态，同一套可适配的评价原则。</span></div>
+        <div class="visual-corner corner-tl"></div><div class="visual-corner corner-tr"></div><div class="visual-corner corner-bl"></div><div class="visual-corner corner-br"></div>
+      </section>
+    </main>
+
+    <footer class="player" aria-label="演示播放器">
+      <nav class="chapters" id="chapters" aria-label="演示章节"></nav>
+      <div class="playback"><div class="transport"><button class="play-button" id="play" aria-label="播放演示"><svg><use href="#i-play"/></svg></button><button class="icon-button" id="replay" aria-label="从头重播"><svg><use href="#i-replay"/></svg></button><button class="icon-button" id="previous" aria-label="上一章节"><svg><use href="#i-back"/></svg></button><button class="icon-button" id="next" aria-label="下一章节"><svg><use href="#i-next"/></svg></button></div><div class="timeline-wrap"><label class="sr-only" for="timeline">播放进度（秒）</label><input id="timeline" type="range" min="0" max="70" step="0.01" value="0" aria-valuetext="00:00，共 01:10"><div class="timeline-ticks"><span>00:00</span><span>01:10</span></div></div><output class="timecode" id="timecode">00:00 <span>/ 01:10</span></output><div class="player-options"><button class="icon-button" id="captions" aria-label="切换图形字幕" aria-pressed="true"><svg><use href="#i-sound"/></svg></button><button class="text-button" id="presentation" aria-pressed="false">演示模式</button><button class="icon-button" id="fullscreen" aria-label="进入全屏"><svg><use href="#i-full"/></svg></button></div></div>
+      <div class="footer-meta"><span>基于 SciHorizon-DataEVA 研究框架 · 全程为预设机制示意</span><span>空格 播放 / 暂停 <span class="meta-divider">·</span> 左右键 切换章节 <span class="meta-divider">·</span> H 隐藏控件</span></div>
+    </footer>
+    <button class="restore-controls" id="restore">显示控件 <kbd>H</kbd></button>
+  </div>
+  <dialog id="info-dialog"><div class="dialog-top"><span class="control-label">ABOUT THIS FILM</span><button class="icon-button" id="close-info" aria-label="关闭说明"><svg><use href="#i-close"/></svg></button></div><h2>评价有据，使用有方。</h2><p>本演示依据 SciHorizon-DataEVA 的 Sci-TQA² 原则与评价工作流制作，用于讲解异构科学数据的 AI 就绪评价机制。</p><p>全部案例、工具执行、诊断和状态为预设流程示意，不是实时评测结果，也不构成可信认证。</p><a href="./files/SciHorizon-DataEVA.pdf" target="_blank" rel="noopener"><svg><use href="#i-book"/></svg>阅读研究论文</a><p class="dialog-note">70 秒主线 · 三种示意数据 · 可回溯时间轴<br>空格：播放 / 暂停　左右键：切换章节　H：演示模式　Esc：退出</p><label class="motion-control"><input id="reduce-motion" type="checkbox">减少动态效果</label></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <noscript>请启用 JavaScript 以播放数据评价动态示意图。</noscript>
+</body>
+</html>
