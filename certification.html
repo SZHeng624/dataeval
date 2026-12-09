@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1013">
+  <meta name="description" content="跟随一座科学数据库的示例申请，查看六项服务能力、公开 FAIR 证据与可信认证决定。">
+  <title>SciHorizon · 可信认证工作台</title>
+  <link rel="icon" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./src/styles.css"><link rel="stylesheet" href="./src/film.css"><link rel="stylesheet" href="./src/certification.css">
+  <script type="module" src="./src/certification.js"></script>
+</head>
+<body class="trust-page">
+<div id="app">
+  <header class="mast">
+    <div class="brand"><img src="./assets/favicon.svg" alt=""><span>SciHorizon</span></div>
+    <span class="mast-divider"></span>
+    <nav class="workspace-switch" aria-label="工作台"><a href="./index.html">数据评价</a><a href="./certification.html" aria-current="page">可信认证</a><a href="./overview.html">总体协同</a></nav>
+    <button class="quiet" id="about">演示说明</button>
+  </header>
+  <main class="workbench">
+    <div class="page-title"><div><div class="kicker"><i></i>CERTIFICATION WORKSPACE</div><h1>可信认证工作台</h1></div><button class="button" id="overview">查看全景</button></div>
+    <div class="console">
+      <aside class="rail" aria-label="认证流程"><div class="rail-top"><span class="section-label">认证流程</span><span class="mono" id="step-count"></span></div>
+        <nav id="chapters" aria-label="定位认证步骤"></nav>
+        <div class="asset-card"><span class="section-label">申请主体</span><div class="asset-name"><b>材料科学示例库</b></div><p>科学数据库服务能力</p><span>流程示意</span></div>
+      </aside>
+      <section class="studio" aria-label="可信认证运行画布">
+        <div class="studio-bar"><span>认证画布</span><span class="status" id="status" role="status"></span></div>
+        <div id="viewport"><div id="world"><svg id="tracks" aria-hidden="true"></svg><div id="stations"></div></div></div>
+        <div class="activity"><i></i><b>认证记录</b><span id="activity"></span></div>
+        <div class="transport" aria-label="演示进度"><button class="icon" id="play" aria-label="开始播放"></button><output id="timecode">00:00 / 01:05</output><input aria-label="认证演示进度（秒）" id="timeline" type="range" min="0" max="65" step=".01" value="0"><button class="speed" id="speed" aria-label="切换播放速度">1×</button><button class="icon" id="fullscreen" aria-label="切换全屏"></button></div>
+      </section>
+    </div>
+    <footer><span>科学数据库 <i>/</i> 可信服务能力认证</span><a href="https://datatrusted.cn/" target="_blank" rel="noopener">科学数据可信认证平台 ↗</a></footer>
+  </main>
+</div>
+<dialog id="info" aria-labelledby="info-title"><button class="button dialog-close" id="close-info">关闭</button><h2 id="info-title">演示说明</h2>
+<p>本地演示以材料科学示例库讲解申请、技术验证和认证决定。技术证据页引用中国科学院植物科学数据中心的植物图片数据集公开历史报告。</p>
+<p>点击章节、能力节点或证据分组可定位并暂停。空格控制播放，左右键切换章节，H 收起操作区，Esc 恢复。</p><label><input type="checkbox" id="reduce-motion"> 减少动态效果</label>
+<p class="source-links"><a href="https://datatrusted.cn/certification" target="_blank" rel="noopener">官方认证流程 ↗</a> <a href="https://datatrusted.cn/evaluate/fair" target="_blank" rel="noopener">FAIR 评估工具 ↗</a></p></dialog>
+<button id="restore" hidden>显示操作区 · H</button><noscript>请启用 JavaScript 使用认证工作台。</noscript>
+</body></html>

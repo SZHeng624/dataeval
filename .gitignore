@@ -1,1 +1,17 @@
-reference/
+# Local research materials and reference implementations
+/reference/
+/docs/
+/files/
+/tests/
+
+# Dependencies and local development files
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+/.agents/
+/.codex/
+/.vscode/
+/.idea/

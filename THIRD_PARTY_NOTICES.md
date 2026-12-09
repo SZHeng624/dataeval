@@ -1,7 +1,9 @@
 # Third party notices
 
 The radial film composition, camera interpolation algorithm and ring styling in
-`src/motion.js`, `src/app.js` and `src/film.css` are adapted from:
+`src/motion.js`, `src/app.js` and `src/film.css`, together with the six-capacity orbit in
+`src/certification.js` and `src/certification.css`, and the persistent process canvas in
+`src/overview.js` and `src/overview.css` are adapted from:
 
 Proactive AI for Superintelligent Agents
 https://github.com/EmpathYang/Proactive-AI-for-Superintelligent-Agents

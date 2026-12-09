@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1013"><meta name="description" content="以完整双路流程图展示数据画像、评价指标、知识规划、执行校验与数据库登记、能力认证、证据核验，汇集数据评价报告和服务认证档案。">
+  <title>SciHorizon · 评价与认证总体协同</title>
+  <link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./src/styles.css"><link rel="stylesheet" href="./src/overview.css">
+  <script type="module" src="./src/overview.js"></script>
+</head>
+<body class="overview-page">
+<div id="app">
+  <header class="mast">
+    <div class="brand"><img src="./assets/favicon.svg" alt=""><span>SciHorizon</span></div><span class="mast-divider"></span>
+    <nav class="workspace-switch" aria-label="工作台"><a href="./index.html">数据评价</a><a href="./certification.html">可信认证</a><a href="./overview.html" aria-current="page">总体协同</a></nav>
+    <button class="quiet" id="about">演示说明</button>
+  </header>
+  <main class="workbench">
+    <div class="page-title"><div><div class="kicker"><i></i>EVALUATION & CERTIFICATION</div><h1>科学数据评价与可信认证</h1></div><button class="button" id="present">演示模式</button></div>
+    <section class="process-film" aria-label="数据评价与可信认证全流程">
+      <div class="film-toolbar"><nav id="stages" aria-label="定位流程环节"></nav><button class="button" id="full-map" aria-pressed="true">完整流程</button></div>
+      <div class="transport">
+        <button class="button" id="play">开始演示</button><output id="timecode">00:00 / 01:15</output>
+        <input type="range" id="timeline" aria-label="演示进度（秒）" min="0" max="75" step=".05" value="0">
+        <button class="speed" id="speed" aria-label="切换速度">1×</button>
+        <button class="button" id="replay" aria-label="重播">重播</button>
+      </div>
+      <div id="process-viewport" tabindex="0" aria-label="完整流程画布，可拖动和缩放">
+        <div id="process-world"></div>
+        <div class="map-controls" aria-label="画布操作"><button id="zoom-out" aria-label="缩小画布">−</button><output id="zoom-label">全景</output><button id="zoom-in" aria-label="放大画布">+</button><button id="mini-map">全景</button><button id="follow" aria-pressed="false">跟随进度</button></div>
+      </div>
+      <div class="film-caption"><span id="stage-name">完整流程</span><p id="stage-description">数据集评价与数据库服务认证并行展开，形成可追溯的评价报告和认证档案。</p></div>
+
+    </section>
+    <footer><span>图像分类为流程示意；FAIR 数值取自标注的公开历史报告</span><span>单击环节聚焦 · 拖动画布平移 · 双击回到全景</span></footer>
+  </main>
+</div>
+<dialog id="info" aria-labelledby="info-title"><button class="button" id="close-info">关闭</button><h2 id="info-title">总体协同演示</h2>
+<p>完整流程固定呈现在同一画布中。两侧使用共同时间轴，分别展示数据集 AI 就绪评价和科学数据库服务能力认证，底部汇集独立成果与治理反馈。</p>
+<p>图像分类、材料审核与认证意见为流程示意。认证侧技术证据引用植物图片数据集公开历史 FAIR 报告，并标注其对象与来源。</p>
+<p>点击环节聚焦，点击「完整流程」查看全部内容。空格播放或暂停，左右键定位环节，H 进入演示模式，Esc 恢复。</p>
+<label><input id="reduce-motion" type="checkbox"> 减少动态效果</label></dialog>
+<button id="restore" hidden>显示操作区 · H</button>
+<noscript>请启用 JavaScript 使用总体协同画布。</noscript>
+</body></html>
